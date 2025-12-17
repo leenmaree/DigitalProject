@@ -1,0 +1,37 @@
+<internal_error>
+	<executable>quartus.exe</executable>
+	<sub_system>unknown</sub_system>
+	<file>unknown</file>
+	<line>0</line>
+	<callstack>
+	0x19205748: resr_rpw + 0x15748 (resr_rpw_dll_get_template_classes + 0xb578)
+	0x0a1762ac: GCL_AFC + 0x62ac (?OnWndMsg@AFC_NESTED_FRAME@@UAEHIIJPAJ@Z + 0x3c)
+	0x6fa70e19: mfc90 + 0x30e19
+	0x6fa6fa0b: mfc90 + 0x2fa0b
+	0x6fa6fc97: mfc90 + 0x2fc97
+	0x6fa6da38: mfc90 + 0x2da38
+	0x7676b02a: USER32 + 0x12b02a (gapfnScSendMessage + 0x1248fa)
+	0x7673e517: USER32 + 0xfe517 (gapfnScSendMessage + 0xf7de7)
+	0x76670bc3: USER32 + 0x30bc3 (gapfnScSendMessage + 0x2a493)
+	0x741c4e04: MSCTF + 0x34e04 (HasDeferredInputForCoreDispatcher + 0x554)
+	0x6fa6e2dc: mfc90 + 0x2e2dc
+	0x7794ce0c: ntdll + 0x18ce0c (KiUserCallbackDispatcher + 0x4c)
+	0x6fa71247: mfc90 + 0x31247
+	0x0a1791a5: GCL_AFC + 0x91a5 (?OnWndMsg@AFC_CHILD_FRAME@@UAEHIIJPAJ@Z + 0x75)
+	0x6fa70e19: mfc90 + 0x30e19
+	0x6fa6fa0b: mfc90 + 0x2fa0b
+	0x6fa6fc97: mfc90 + 0x2fc97
+	0x6fa6da38: mfc90 + 0x2da38
+	0x7676b02a: USER32 + 0x12b02a (gapfnScSendMessage + 0x1248fa)
+	0x6fa7004d: mfc90 + 0x3004d
+	0x741c4e04: MSCTF + 0x34e04 (HasDeferredInputForCoreDispatcher + 0x554)
+	0xffffffffffffffff:
+	</callstack>
+	<error>Current editor: RPW, SFW, WED, RPW, WED, WED, WED, WED, WED</error>
+	<date>Fri Jan 03 17:25:18 2025</date>
+	<version>Quartus II Version 9.0 Build 132 02/25/2009 SJ Web Edition</version>
+	<full_error>Access Violation at 0X19205748
+Current editor: RPW, SFW, WED, RPW, WED, WED, WED, WED, WED
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Web Edition </full_error>
+</internal_error>
+

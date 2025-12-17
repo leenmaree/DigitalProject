@@ -1,0 +1,163 @@
+Classic Timing Analyzer report for DigitalProject
+Sun Jan 05 22:39:28 2025
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. tpd
+  5. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                 ;
++------------------------------+-------+---------------+-------------+------+------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time ; From ; To   ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+-------------+------+------+------------+----------+--------------+
+; Worst-case tpd               ; N/A   ; None          ; 10.807 ns   ; c1   ; cary ; --         ; --       ; 0            ;
+; Total number of failed paths ;       ;               ;             ;      ;      ;            ;          ; 0            ;
++------------------------------+-------+---------------+-------------+------+------+------------+----------+--------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                           ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                              ; Setting            ; From ; To ; Entity Name ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                         ; EP2S15F484C3       ;      ;    ;             ;
+; Timing Models                                                       ; Final              ;      ;    ;             ;
+; Default hold multicycle                                             ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                           ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                              ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                      ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                    ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                               ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                             ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                    ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                       ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node               ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                               ; 10                 ;      ;    ;             ;
+; Number of paths to report                                           ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                        ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                              ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                          ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                        ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis      ; Off                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                          ; Near End           ;      ;    ;             ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++---------------------------------------------------------------+
+; tpd                                                           ;
++-------+-------------------+-----------------+--------+--------+
+; Slack ; Required P2P Time ; Actual P2P Time ; From   ; To     ;
++-------+-------------------+-----------------+--------+--------+
+; N/A   ; None              ; 10.807 ns       ; c1     ; cary   ;
+; N/A   ; None              ; 10.445 ns       ; A[0]   ; cary   ;
+; N/A   ; None              ; 10.368 ns       ; B[3]   ; cary   ;
+; N/A   ; None              ; 10.290 ns       ; c1     ; C[3]   ;
+; N/A   ; None              ; 10.214 ns       ; A[1]   ; cary   ;
+; N/A   ; None              ; 9.961 ns        ; B[3]   ; borrow ;
+; N/A   ; None              ; 9.928 ns        ; A[0]   ; C[3]   ;
+; N/A   ; None              ; 9.824 ns        ; A[0]   ; borrow ;
+; N/A   ; None              ; 9.807 ns        ; B[1]   ; cary   ;
+; N/A   ; None              ; 9.726 ns        ; A[1]   ; C[3]   ;
+; N/A   ; None              ; 9.725 ns        ; B[0]   ; cary   ;
+; N/A   ; None              ; 9.679 ns        ; B[2]   ; cary   ;
+; N/A   ; None              ; 9.624 ns        ; A[1]   ; borrow ;
+; N/A   ; None              ; 9.614 ns        ; A[2]   ; cary   ;
+; N/A   ; None              ; 9.551 ns        ; sel[2] ; C[3]   ;
+; N/A   ; None              ; 9.532 ns        ; B[1]   ; C[3]   ;
+; N/A   ; None              ; 9.430 ns        ; B[1]   ; borrow ;
+; N/A   ; None              ; 9.307 ns        ; c1     ; C[2]   ;
+; N/A   ; None              ; 9.272 ns        ; B[2]   ; borrow ;
+; N/A   ; None              ; 9.254 ns        ; A[2]   ; C[3]   ;
+; N/A   ; None              ; 9.237 ns        ; B[0]   ; C[3]   ;
+; N/A   ; None              ; 9.173 ns        ; A[2]   ; borrow ;
+; N/A   ; None              ; 9.164 ns        ; B[2]   ; C[3]   ;
+; N/A   ; None              ; 9.138 ns        ; c2     ; C[3]   ;
+; N/A   ; None              ; 9.135 ns        ; B[0]   ; borrow ;
+; N/A   ; None              ; 9.054 ns        ; B[3]   ; C[3]   ;
+; N/A   ; None              ; 9.038 ns        ; A[0]   ; C[2]   ;
+; N/A   ; None              ; 9.036 ns        ; c2     ; borrow ;
+; N/A   ; None              ; 9.025 ns        ; c1     ; C[1]   ;
+; N/A   ; None              ; 8.937 ns        ; sel[2] ; C[1]   ;
+; N/A   ; None              ; 8.918 ns        ; A[3]   ; cary   ;
+; N/A   ; None              ; 8.875 ns        ; sel[1] ; C[3]   ;
+; N/A   ; None              ; 8.860 ns        ; c1     ; C[0]   ;
+; N/A   ; None              ; 8.838 ns        ; A[1]   ; C[2]   ;
+; N/A   ; None              ; 8.830 ns        ; sel[0] ; C[3]   ;
+; N/A   ; None              ; 8.804 ns        ; A[0]   ; C[1]   ;
+; N/A   ; None              ; 8.762 ns        ; sel[2] ; C[2]   ;
+; N/A   ; None              ; 8.718 ns        ; A[3]   ; borrow ;
+; N/A   ; None              ; 8.644 ns        ; B[1]   ; C[2]   ;
+; N/A   ; None              ; 8.619 ns        ; sel[2] ; C[0]   ;
+; N/A   ; None              ; 8.465 ns        ; A[0]   ; C[0]   ;
+; N/A   ; None              ; 8.349 ns        ; B[0]   ; C[2]   ;
+; N/A   ; None              ; 8.250 ns        ; c2     ; C[2]   ;
+; N/A   ; None              ; 8.230 ns        ; c2     ; C[1]   ;
+; N/A   ; None              ; 8.213 ns        ; sel[1] ; C[1]   ;
+; N/A   ; None              ; 8.182 ns        ; A[3]   ; C[3]   ;
+; N/A   ; None              ; 8.160 ns        ; sel[0] ; C[1]   ;
+; N/A   ; None              ; 8.117 ns        ; B[2]   ; C[2]   ;
+; N/A   ; None              ; 8.038 ns        ; sel[1] ; C[2]   ;
+; N/A   ; None              ; 8.038 ns        ; A[1]   ; C[1]   ;
+; N/A   ; None              ; 7.988 ns        ; c2     ; C[0]   ;
+; N/A   ; None              ; 7.949 ns        ; B[1]   ; C[1]   ;
+; N/A   ; None              ; 7.931 ns        ; A[2]   ; C[2]   ;
+; N/A   ; None              ; 7.895 ns        ; sel[1] ; C[0]   ;
+; N/A   ; None              ; 7.821 ns        ; B[0]   ; C[1]   ;
+; N/A   ; None              ; 7.786 ns        ; sel[0] ; C[0]   ;
+; N/A   ; None              ; 7.778 ns        ; sel[0] ; C[2]   ;
+; N/A   ; None              ; 7.710 ns        ; B[0]   ; C[0]   ;
++-------+-------------------+-----------------+--------+--------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Web Edition
+    Info: Processing started: Sun Jan 05 22:39:27 2025
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off DigitalProject -c DigitalProject --timing_analysis_only
+Info: Longest tpd from source pin "c1" to destination pin "cary" is 10.807 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.807 ns) = 0.807 ns; Loc. = PIN_H11; Fanout = 3; PIN Node = 'c1'
+    Info: 2: + IC(5.017 ns) + CELL(0.225 ns) = 6.049 ns; Loc. = LCCOMB_X23_Y2_N18; Fanout = 3; COMB Node = 'Adder:comb_4|FullAdder:comb_5|cary~0'
+    Info: 3: + IC(0.241 ns) + CELL(0.225 ns) = 6.515 ns; Loc. = LCCOMB_X23_Y2_N4; Fanout = 1; COMB Node = 'Adder:comb_4|FullAdder:comb_7|cary~0'
+    Info: 4: + IC(2.294 ns) + CELL(1.998 ns) = 10.807 ns; Loc. = PIN_C12; Fanout = 0; PIN Node = 'cary'
+    Info: Total cell delay = 3.255 ns ( 30.12 % )
+    Info: Total interconnect delay = 7.552 ns ( 69.88 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 356 megabytes
+    Info: Processing ended: Sun Jan 05 22:39:28 2025
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+
